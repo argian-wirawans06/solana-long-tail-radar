@@ -1,0 +1,12 @@
+{
+  "name": "solana-long-tail-radar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Solana Long-Tail Radar — Superteam Earn Long Tail hackathon, Track A (Analytics, Data & Media)",
+  "scripts": {
+    "fetch": "node scripts/fetch-snapshot.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node scripts/verify.mjs"
+  }
+}

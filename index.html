@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solana Long-Tail Radar — CoinGecko API Hackathon, Track A</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header>
+  <h1>📡 Solana Long-Tail Radar</h1>
+  <p class="sub">Which new Solana tokens will still be alive in 90 days? Survival scores, narrative rotation, and a daily briefing — built entirely on the CoinGecko API.</p>
+  <p id="status" class="status">Loading…</p>
+</header>
+<main>
+  <section><h2>📰 Daily Market Recap</h2><div id="recap" class="card"></div></section>
+  <section><h2>🛟 Launchpad Survival Score — Pump.fun ecosystem</h2>
+    <p class="note">0–100 from liquidity activity, market-cap maturity, track record, momentum stability, and resilience. Methodology in README &amp; <code>scoring.js</code>.</p>
+    <div class="tablewrap"><table id="survival"><thead><tr><th>#</th><th>Token</th><th>Score</th><th>Verdict</th><th>Price</th><th>24h</th><th>7d</th><th>Market cap</th><th>Turnover</th><th>Age</th></tr></thead><tbody></tbody></table></div>
+  </section>
+  <section><h2>🔄 Narrative Rotation — CoinGecko categories</h2>
+    <div class="cols"><div><h3>Flowing in</h3><ol id="inflow"></ol></div><div><h3>Flowing out</h3><ol id="outflow"></ol></div></div>
+  </section>
+  <section><h2>🔥 Trending on CoinGecko</h2><div id="trending" class="chips"></div></section>
+</main>
+<footer>Data: CoinGecko API. The bundled snapshot is refreshed with an Analyst (Pro) key kept server-side only; the browser itself uses keyless public endpoints. Not financial advice. Built Dec 2026 for Superteam Earn Long Tail — Track A: Analytics, Data &amp; Media.</footer>
+<script src="config.js"></script>
+<script src="scoring.js"></script>
+<script src="app.js"></script>
+</body></html>
