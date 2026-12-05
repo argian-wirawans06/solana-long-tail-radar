@@ -3,7 +3,7 @@
 **Status update (5 Dec 2026, later):** Ren approved execution. The repo
 was restructured so the **repo root is the static site root** and the demo
 will be hosted on **GitHub Pages** at
-https://argianwirawans06.github.io/solana-long-tail-radar/ — this supersedes
+https://argian-wirawans06.github.io/solana-long-tail-radar/ — this supersedes
 the Netlify/`dist/` layout sketched below (kept for history). References to
 `public/` below now mean the repo-root site files. Local prep (restructure,
 security sweep, first commit) is done; push + Pages enablement happen once

@@ -59,7 +59,7 @@ public rate limit bites it simply keeps the snapshot and says so.
 
 ## Live demo
 
-**https://argianwirawans06.github.io/solana-long-tail-radar/**
+**https://argian-wirawans06.github.io/solana-long-tail-radar/**
 
 Hosted on GitHub Pages from this repo's root. The repo root **is** the
 static site root (`index.html`, `app.js`, `styles.css`, `config.js`,
@@ -111,7 +111,7 @@ dashboard are all new work written inside the build window (1–15 Dec).
 ## Submission checklist
 
 - [ ] Public GitHub repo — https://github.com/argian-wirawans06/solana-long-tail-radar
-- [ ] Live demo link — https://argianwirawans06.github.io/solana-long-tail-radar/ (GitHub Pages, repo root)
+- [ ] Live demo link — https://argian-wirawans06.github.io/solana-long-tail-radar/ (GitHub Pages, repo root)
 - [ ] 2–3 min demo video — **TODO**
 - [x] Uses CoinGecko API for Solana data (verified live, see BUILD_LOG.md)
 - [x] Runs end-to-end locally with real data (`node scripts/verify.mjs`)

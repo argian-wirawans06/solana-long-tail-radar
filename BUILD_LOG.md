@@ -141,7 +141,7 @@ report.
 
 Ren approved creating the public repo and deploying the live demo.
 Hosting decision: **GitHub Pages project site** —
-https://argianwirawans06.github.io/solana-long-tail-radar/
+https://argian-wirawans06.github.io/solana-long-tail-radar/
 
 **Restructure (one canonical layout):**
 
@@ -191,3 +191,19 @@ https://argianwirawans06.github.io/solana-long-tail-radar/
 remote `origin` = `git@github.com:argian-wirawans06/solana-long-tail-radar.git`,
 first commit created. **Not pushed, Pages not enabled yet** — pending the
 SSH key being added to the GitHub account (parallel browser task).
+
+## 2026-12-05 — Pushed, Pages live, demo verified, URL typo fix
+
+- Repo pushed to GitHub: first commit `32465d8` ("Solana Long-Tail Radar —
+  CoinGecko API analytics dashboard (Superteam Long Tail Track A)") is on
+  `origin/main` at https://github.com/argian-wirawans06/solana-long-tail-radar
+- GitHub Pages enabled (branch `main`, root) and the live demo verified in a
+  real browser at https://argian-wirawans06.github.io/solana-long-tail-radar/ :
+  the dashboard renders all panels, the status line updates to LIVE CoinGecko
+  data, and `data/snapshot.json` loads (snapshot source: pro-api.coingecko.com).
+- URL typo fix (same day): several files carried the non-hyphen GitHub
+  username `argianwirawans06` in the github.io / github.com URLs — that host
+  returns 404. Ren's GitHub username is hyphenated: `argian-wirawans06`.
+  Fixed in README.md, BUILD_LOG.md, SUBMISSION_PLAN.md (4 occurrences).
+  The email argianwirawans06@gmail.com and the Superteam profile URL
+  (superteam.fun/earn/t/argianwirawans06) have NO hyphen and were left as-is.
